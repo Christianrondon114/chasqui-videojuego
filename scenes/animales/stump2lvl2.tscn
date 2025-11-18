@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://ms304ohdj7re"]
+
+[ext_resource type="Texture2D" uid="uid://gtxgyldau2gn" path="res://assets/img/background/niveles/nivel2/stumplvl2-removebg-preview.png" id="1_0x410"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3poun"]
+size = Vector2(91.5, 117)
+
+[node name="Stump2Lvl2" type="Area2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(4, 60)
+scale = Vector2(0.423, 0.4185)
+texture = ExtResource("1_0x410")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(6.25, 64)
+shape = SubResource("RectangleShape2D_3poun")

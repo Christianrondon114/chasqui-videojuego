@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://ctow0djnv3y2g"
+path="res://.godot/imported/primer.dialogue-cf7c3bf2240716fec5a6e9ee1f6e3824.tres"
+
+[deps]
+
+source_file="res://dialogues/primer.dialogue"
+dest_files=["res://.godot/imported/primer.dialogue-cf7c3bf2240716fec5a6e9ee1f6e3824.tres"]
+
+[params]
+
+defaults=true

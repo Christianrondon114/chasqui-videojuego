@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://cggg646bigvj6"]
+
+[ext_resource type="Texture2D" uid="uid://bbbxj4a5n51sn" path="res://assets/img/animals/capibara-removebg-preview.png" id="1_ti0cn"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ti0cn"]
+radius = 60.0
+height = 154.0
+
+[node name="Capibara" type="Area2D"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(6, 37)
+shape = SubResource("CapsuleShape2D_ti0cn")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(-1, 13)
+scale = Vector2(0.304817, 0.478261)
+texture = ExtResource("1_ti0cn")

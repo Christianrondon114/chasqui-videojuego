@@ -1,0 +1,16 @@
+[gd_scene load_steps=2 format=3 uid="uid://btdxpemlmwebw"]
+
+[ext_resource type="Texture2D" uid="uid://k45hosntq0y5" path="res://assets/img/background/niveles/nivel1/stump-removebg-preview.png" id="1_1xbdj"]
+
+[node name="Stump" type="Area2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(3, 38)
+scale = Vector2(0.396261, 0.437941)
+texture = ExtResource("1_1xbdj")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
+position = Vector2(9, 26)
+scale = Vector2(4.58789, 6.24859)
+polygon = PackedVector2Array(20, 14, -20, 14, -10.5, -5.75, -1.9907, 0.615794, 10.5, -13.5)

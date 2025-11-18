@@ -1,0 +1,91 @@
+[gd_scene load_steps=11 format=3 uid="uid://dhiwmsgc3t18m"]
+
+[ext_resource type="Script" uid="uid://d3u3u2jk2lr1s" path="res://scenes/historia.gd" id="1_jjlds"]
+[ext_resource type="PackedScene" uid="uid://b0vs00g2vnoir" path="res://scenes/example_balloon.tscn" id="1_q5x5n"]
+[ext_resource type="Texture2D" uid="uid://ch2avl417i868" path="res://assets/history/part1.png" id="3_ak3hd"]
+[ext_resource type="AudioStream" uid="uid://cki1etva2murs" path="res://assets/sound/viento.mp3" id="4_nsfvc"]
+[ext_resource type="Texture2D" uid="uid://cxw3wctvrwefb" path="res://assets/history/jeje.jpg" id="5_uiyx8"]
+[ext_resource type="Texture2D" uid="uid://dy44xiquwiohw" path="res://assets/history/paisaje.png" id="5_ynj4v"]
+[ext_resource type="Texture2D" uid="uid://b1nua2epoektr" path="res://assets/history/recorrido.png" id="6_g5mom"]
+[ext_resource type="AudioStream" uid="uid://dn4lt4vp41n4j" path="res://assets/sound/siguiente-pagina-139418.mp3" id="7_0mn84"]
+[ext_resource type="Texture2D" uid="uid://idxtgoyqv0yj" path="res://assets/history/quipu.jpg" id="7_mns2c"]
+[ext_resource type="Texture2D" uid="uid://dtbply4w5pus" path="res://assets/history/escena6.jpg" id="9_3gohy"]
+
+[node name="Historia" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = -5.0
+offset_right = 4.0
+offset_bottom = -5.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_jjlds")
+
+[node name="ExampleBalloon" parent="." instance=ExtResource("1_q5x5n")]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("4_nsfvc")
+autoplay = true
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -27.0
+offset_top = -14.0
+offset_right = 6.0
+offset_bottom = 40.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Escena1" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(564.281, 239.219)
+scale = Vector2(0.772034, 0.697566)
+texture = ExtResource("3_ak3hd")
+
+[node name="Escena2" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(589, 232)
+scale = Vector2(0.64019, 0.514648)
+texture = ExtResource("5_uiyx8")
+
+[node name="Escena3" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(598, 257.817)
+scale = Vector2(0.608641, 0.532846)
+texture = ExtResource("7_mns2c")
+
+[node name="Escena4" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(585, 233.5)
+scale = Vector2(1.48951, 1.32143)
+texture = ExtResource("5_ynj4v")
+
+[node name="Escena5" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(576.5, 238)
+scale = Vector2(1.79332, 1.5047)
+texture = ExtResource("6_g5mom")
+
+[node name="Escena6" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(607, 261)
+scale = Vector2(0.740071, 0.592896)
+texture = ExtResource("9_3gohy")
+
+[node name="sigpagina" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("7_0mn84")
+
+[node name="LabelContinuar" type="Label" parent="."]
+layout_mode = 0
+offset_left = 866.0
+offset_top = 312.0
+offset_right = 1123.0
+offset_bottom = 335.0
+text = "Click para empezar la aventura...."

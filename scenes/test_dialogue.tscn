@@ -1,0 +1,19 @@
+[gd_scene load_steps=2 format=3 uid="uid://dbccnycvyuire"]
+
+[sub_resource type="GDScript" id="GDScript_3w6h8"]
+script/source = "extends Control
+
+func _ready():
+	var dialogue_res = load(\"res://dialogues/test.dialogue\")
+	await DialogueManager.show_dialogue_balloon(dialogue_res, \"start\")
+	print(\"✅ Diálogo finalizado correctamente.\")
+"
+
+[node name="TestDialogue" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = SubResource("GDScript_3w6h8")

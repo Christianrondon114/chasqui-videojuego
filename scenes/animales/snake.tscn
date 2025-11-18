@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://bjf4atl3kcewc"]
+
+[ext_resource type="Texture2D" uid="uid://duc1o8k3xhrns" path="res://assets/img/animals/serpiente_jungla-removebg-preview.png" id="1_q5nei"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jdqc3"]
+size = Vector2(188, 52)
+
+[node name="Snake" type="Area2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(-51, 12)
+scale = Vector2(0.463245, 0.690909)
+texture = ExtResource("1_q5nei")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-4, 87)
+shape = SubResource("RectangleShape2D_jdqc3")

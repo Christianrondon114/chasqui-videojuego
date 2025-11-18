@@ -1,0 +1,133 @@
+[gd_scene load_steps=15 format=3 uid="uid://bc52o7cx65j0q"]
+
+[ext_resource type="Script" uid="uid://b8elajoeia7s6" path="res://scenes/menu.gd" id="1_vjb58"]
+[ext_resource type="Texture2D" uid="uid://cbswdfhqnxsab" path="res://assets/img/background/article_graph.png" id="2_con2f"]
+[ext_resource type="AudioStream" uid="uid://cbpxtpjqfus2v" path="res://assets/sound/EL CONDOR PASA.mp3" id="3_con2f"]
+[ext_resource type="Script" uid="uid://bxhaex34x7wb" path="res://scenes/audio-menu.gd" id="4_mhnvy"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4ytvr"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mj5lg"]
+bg_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_13sgg"]
+bg_color = Color(0.309804, 0.207843, 0.172549, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mhnvy"]
+bg_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ufwb2"]
+bg_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_i6lef"]
+bg_color = Color(0.309804, 0.207843, 0.172549, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_70i5f"]
+bg_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_g3eks"]
+bg_color = Color(0.309804, 0.207843, 0.172549, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6cdou"]
+bg_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_v86rl"]
+bg_color = Color(0.309804, 0.207843, 0.172549, 1)
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_vjb58")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -4.0
+offset_top = -2.0
+offset_right = 4.0
+offset_bottom = -2.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_con2f")
+expand_mode = 1
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 0
+offset_left = 255.0
+offset_top = 417.0
+offset_right = 948.0
+offset_bottom = 565.0
+color = Color(1, 1, 1, 0.321569)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -308.0
+offset_top = -218.0
+offset_right = 29.0
+offset_bottom = -12.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = 10
+
+[node name="PlayTeclado" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+theme_override_styles/focus = SubResource("StyleBoxFlat_4ytvr")
+theme_override_styles/hover = SubResource("StyleBoxFlat_mj5lg")
+theme_override_styles/normal = SubResource("StyleBoxFlat_13sgg")
+text = "JUGAR TECLADO"
+
+[node name="Salir" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+theme_override_styles/focus = SubResource("StyleBoxFlat_mhnvy")
+theme_override_styles/hover = SubResource("StyleBoxFlat_ufwb2")
+theme_override_styles/normal = SubResource("StyleBoxFlat_i6lef")
+text = "SALIR
+"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_con2f")
+script = ExtResource("4_mhnvy")
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="."]
+layout_mode = 2
+offset_left = 626.0
+offset_top = 431.0
+offset_right = 932.0
+offset_bottom = 556.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = 10
+
+[node name="PlayVoz" type="Button" parent="VBoxContainer2"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+theme_override_styles/hover = SubResource("StyleBoxFlat_70i5f")
+theme_override_styles/normal = SubResource("StyleBoxFlat_g3eks")
+text = "JUGAR VOZ"
+
+[node name="Opciones" type="Button" parent="VBoxContainer2"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+theme_override_styles/hover = SubResource("StyleBoxFlat_6cdou")
+theme_override_styles/normal = SubResource("StyleBoxFlat_v86rl")
+text = "OPCIONES"
+
+[connection signal="pressed" from="VBoxContainer/PlayTeclado" to="." method="_on_play_teclado_pressed"]
+[connection signal="pressed" from="VBoxContainer/PlayTeclado" to="." method="_on_play_pressed"]
+[connection signal="pressed" from="VBoxContainer/Salir" to="." method="_on_salir_pressed"]
+[connection signal="pressed" from="VBoxContainer2/PlayVoz" to="." method="_on_play_voz_pressed"]
+[connection signal="pressed" from="VBoxContainer2/PlayVoz" to="." method="_on_play_pressed"]
+[connection signal="pressed" from="VBoxContainer2/Opciones" to="." method="_on_opciones_pressed"]

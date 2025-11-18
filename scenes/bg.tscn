@@ -1,0 +1,107 @@
+[gd_scene load_steps=10 format=3 uid="uid://bpkphu8qj137m"]
+
+[ext_resource type="Texture2D" uid="uid://cdkf5log8tct5" path="res://assets/img/background/niveles/nivel1/selva.jpg" id="1_dpp0m"]
+[ext_resource type="Texture2D" uid="uid://du8sauqt8rt27" path="res://assets/img/background/niveles/nivel1/unnamed-removebg-preview.png" id="2_dpp0m"]
+[ext_resource type="Texture2D" uid="uid://0vqrlpu3sssl" path="res://assets/img/background/niveles/nivel1/Gemini_Generated_Image_p5j7h7p5j7h7p5j7-removebg-preview.png" id="3_qd2e1"]
+[ext_resource type="Texture2D" uid="uid://d01ct4nscto86" path="res://assets/img/background/niveles/nivel2/backgroundlvl2.jpg" id="4_w68nc"]
+[ext_resource type="Texture2D" uid="uid://djltiq8yn3sgo" path="res://assets/img/background/niveles/nivel2/Gemini_Generated_Image_byp3m9byp3m9byp3-removebg-preview.png" id="5_w68nc"]
+[ext_resource type="Texture2D" uid="uid://ce356o5l6mrn3" path="res://assets/img/background/niveles/nivel2/silueta2lvl2-removebg-preview.png" id="6_bf1jy"]
+[ext_resource type="Texture2D" uid="uid://bom41wceog50t" path="res://assets/img/background/niveles/nivel2/silueta3lvl2-removebg-preview (1).png" id="7_r6ch1"]
+[ext_resource type="Texture2D" uid="uid://cwr5x7or3s6x1" path="res://assets/img/background/niveles/nivel3/background.jpg" id="8_j28yk"]
+[ext_resource type="Texture2D" uid="uid://sgo0hmfs8e7h" path="res://assets/img/background/niveles/nivel3/silueta1lvl3-removebg-preview.png" id="9_we8gc"]
+
+[node name="Bg" type="ParallaxBackground"]
+
+[node name="nivel1-background" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(2, 1)
+scale = Vector2(1.12207, 1.20859)
+texture = ExtResource("1_dpp0m")
+centered = false
+
+[node name="nivel1-silueta1" type="ParallaxLayer" parent="."]
+visible = false
+motion_scale = Vector2(0.8, 1)
+motion_mirroring = Vector2(1152, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="nivel1-silueta1"]
+position = Vector2(-165, -100)
+scale = Vector2(3.094, 1.75)
+texture = ExtResource("2_dpp0m")
+centered = false
+
+[node name="nivel1-silueta2" type="ParallaxLayer" parent="."]
+visible = false
+motion_scale = Vector2(0.9, 1)
+motion_mirroring = Vector2(1152, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="nivel1-silueta2"]
+position = Vector2(-179, -104)
+scale = Vector2(3.33, 1.698)
+texture = ExtResource("3_qd2e1")
+centered = false
+
+[node name="nivel2-background" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(578.5, 326.5)
+scale = Vector2(1.12793, 0.635742)
+texture = ExtResource("4_w68nc")
+
+[node name="nivel2-silueta1" type="ParallaxLayer" parent="."]
+motion_scale = Vector2(0.6, 1)
+motion_mirroring = Vector2(1152, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="nivel2-silueta1"]
+position = Vector2(197, 542)
+scale = Vector2(0.902, 1.243)
+texture = ExtResource("5_w68nc")
+
+[node name="nivel2-silueta2" type="ParallaxLayer" parent="."]
+visible = false
+motion_mirroring = Vector2(1152, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="nivel2-silueta2"]
+position = Vector2(372.095, 99.4093)
+scale = Vector2(0.80266, 0.628728)
+texture = ExtResource("6_bf1jy")
+
+[node name="nivel2-silueta3" type="ParallaxLayer" parent="."]
+visible = false
+motion_mirroring = Vector2(1152, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="nivel2-silueta3"]
+position = Vector2(899, 119)
+scale = Vector2(0.701183, 0.746269)
+texture = ExtResource("7_r6ch1")
+
+[node name="nivel3-background" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(575, 324.5)
+scale = Vector2(1.125, 0.633789)
+texture = ExtResource("8_j28yk")
+
+[node name="nivel3-silueta1" type="ParallaxLayer" parent="."]
+visible = false
+motion_mirroring = Vector2(1152, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="nivel3-silueta1"]
+position = Vector2(208, 475)
+scale = Vector2(0.844, 1.035)
+texture = ExtResource("9_we8gc")
+
+[node name="nivel3-silueta2" type="ParallaxLayer" parent="."]
+visible = false
+motion_mirroring = Vector2(1152, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="nivel3-silueta2"]
+position = Vector2(905, 466)
+texture = ExtResource("9_we8gc")
+
+[node name="nivel3-silueta3" type="ParallaxLayer" parent="."]
+visible = false
+motion_mirroring = Vector2(1152, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="nivel3-silueta3"]
+position = Vector2(522, 472)
+scale = Vector2(0.842, 0.988)
+texture = ExtResource("9_we8gc")

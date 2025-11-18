@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://cxqfw23lun5k6"
+path="res://.godot/imported/tercero.dialogue-d79bf9ff33cf8dc1c1defc95c41d53e4.tres"
+
+[deps]
+
+source_file="res://dialogues/tercero.dialogue"
+dest_files=["res://.godot/imported/tercero.dialogue-d79bf9ff33cf8dc1c1defc95c41d53e4.tres"]
+
+[params]
+
+defaults=true

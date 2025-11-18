@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://baakx5w7arkge"
+path="res://.godot/imported/sexto.dialogue-b862425a83384af06dd873a644cf56fb.tres"
+
+[deps]
+
+source_file="res://dialogues/sexto.dialogue"
+dest_files=["res://.godot/imported/sexto.dialogue-b862425a83384af06dd873a644cf56fb.tres"]
+
+[params]
+
+defaults=true

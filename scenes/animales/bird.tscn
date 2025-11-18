@@ -1,0 +1,74 @@
+[gd_scene load_steps=11 format=3 uid="uid://crugqy7j4jt4a"]
+
+[ext_resource type="Script" uid="uid://cqr1nf8pyh2im" path="res://scenes/bird.gd" id="1_pehsr"]
+[ext_resource type="Texture2D" uid="uid://cw2140n35ppiw" path="res://assets/img/background/condor.png" id="2_a5ruc"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hq4t0"]
+atlas = ExtResource("2_a5ruc")
+region = Rect2(0, 0, 205, 186)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_twsrt"]
+atlas = ExtResource("2_a5ruc")
+region = Rect2(205, 0, 205, 186)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b7mtg"]
+atlas = ExtResource("2_a5ruc")
+region = Rect2(410, 0, 205, 186)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bdh3x"]
+atlas = ExtResource("2_a5ruc")
+region = Rect2(615, 0, 205, 186)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jggmu"]
+atlas = ExtResource("2_a5ruc")
+region = Rect2(820, 0, 205, 186)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_5lysr"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hq4t0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_twsrt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b7mtg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bdh3x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jggmu")
+}],
+"loop": true,
+"name": &"flying",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fqt42"]
+size = Vector2(222, 47.875)
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_s8m3f"]
+radius = 32.0
+height = 64.0
+
+[node name="Bird" type="Area2D"]
+script = ExtResource("1_pehsr")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+position = Vector2(-5, -36)
+scale = Vector2(1.61707, 1.85215)
+sprite_frames = SubResource("SpriteFrames_5lysr")
+animation = &"flying"
+autoplay = "flying"
+frame_progress = 0.402144
+speed_scale = 0.7
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_fqt42")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="."]
+position = Vector2(0, -41)
+shape = SubResource("CapsuleShape2D_s8m3f")

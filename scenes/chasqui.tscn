@@ -1,0 +1,116 @@
+[gd_scene load_steps=17 format=3 uid="uid://bhtein0chknfn"]
+
+[ext_resource type="Script" uid="uid://dsn35osuudee3" path="res://scenes/chasqui.gd" id="1_1stpw"]
+[ext_resource type="AudioStream" uid="uid://dscpg6m666dta" path="res://assets/sound/jump.wav" id="2_60go1"]
+[ext_resource type="Texture2D" uid="uid://c0u85tt6il8sn" path="res://assets/img/background/chasqui_duk.png" id="2_n4pby"]
+[ext_resource type="Texture2D" uid="uid://ff0l2u3r6lte" path="res://assets/img/background/chasqui_run.png" id="2_qwydg"]
+[ext_resource type="Texture2D" uid="uid://dm61vu5ugxdn2" path="res://assets/img/background/chasqui_idle.png" id="3_focm0"]
+[ext_resource type="Texture2D" uid="uid://duw6p8bb1mlsh" path="res://assets/img/background/chasqui_jump.png" id="4_mdm24"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wowdb"]
+atlas = ExtResource("2_n4pby")
+region = Rect2(304, 0, 152, 183)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u8i2d"]
+atlas = ExtResource("3_focm0")
+region = Rect2(0, 0, 162, 169)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x81ab"]
+atlas = ExtResource("4_mdm24")
+region = Rect2(0, 0, 141, 176)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qwydg"]
+atlas = ExtResource("2_qwydg")
+region = Rect2(170, 0, 170, 170)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7mjhv"]
+atlas = ExtResource("2_qwydg")
+region = Rect2(340, 0, 170, 170)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_focm0"]
+atlas = ExtResource("2_qwydg")
+region = Rect2(510, 0, 170, 170)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mdm24"]
+atlas = ExtResource("2_qwydg")
+region = Rect2(680, 0, 170, 170)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_6wmvf"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wowdb")
+}],
+"loop": true,
+"name": &"duck",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u8i2d")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x81ab")
+}],
+"loop": true,
+"name": &"jump",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qwydg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7mjhv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_focm0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mdm24")
+}],
+"loop": true,
+"name": &"run",
+"speed": 7.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_whux2"]
+size = Vector2(10.5625, 38.75)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_t1b5m"]
+size = Vector2(17.4688, 11.8125)
+
+[node name="Chasqui" type="CharacterBody2D"]
+z_index = 1
+scale = Vector2(8, 8)
+script = ExtResource("1_1stpw")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+light_mask = 17
+texture_filter = 1
+position = Vector2(10, -1.5)
+scale = Vector2(0.11, 0.167)
+sprite_frames = SubResource("SpriteFrames_6wmvf")
+animation = &"run"
+autoplay = "idle"
+frame_progress = 0.324196
+speed_scale = 1.5
+
+[node name="RunCol" type="CollisionShape2D" parent="."]
+position = Vector2(9.5, 0.625)
+scale = Vector2(0.5, 0.5)
+shape = SubResource("RectangleShape2D_whux2")
+
+[node name="DuckCol" type="CollisionShape2D" parent="."]
+position = Vector2(10.0078, 2.625)
+scale = Vector2(0.5, 0.5)
+shape = SubResource("RectangleShape2D_t1b5m")
+
+[node name="JumpSound" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2_60go1")
+volume_db = -25.0

@@ -1,0 +1,40 @@
+[gd_scene load_steps=5 format=3 uid="uid://dhiwmsgc3t18m"]
+
+[ext_resource type="Script" uid="uid://d3u3u2jk2lr1s" path="res://scenes/historia.gd" id="1_jjlds"]
+[ext_resource type="PackedScene" uid="uid://b0vs00g2vnoir" path="res://scenes/example_balloon.tscn" id="1_q5x5n"]
+[ext_resource type="Texture2D" uid="uid://ch2avl417i868" path="res://assets/history/part1.png" id="3_ak3hd"]
+[ext_resource type="AudioStream" uid="uid://cki1etva2murs" path="res://assets/sound/viento.mp3" id="4_nsfvc"]
+
+[node name="Historia" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = -5.0
+offset_right = 4.0
+offset_bottom = -5.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_jjlds")
+
+[node name="ExampleBalloon" parent="." instance=ExtResource("1_q5x5n")]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("4_nsfvc")
+autoplay = true
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 2.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(538, 287)
+scale = Vector2(0.703613, 0.699122)
+texture = ExtResource("3_ak3hd")

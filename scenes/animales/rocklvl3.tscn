@@ -1,0 +1,17 @@
+[gd_scene load_steps=2 format=3 uid="uid://becg7ye7awuif"]
+
+[ext_resource type="Texture2D" uid="uid://bxeo6djuun06v" path="res://assets/img/background/niveles/nivel3/Gemini_Generated_Image_m8kxwim8kxwim8kx-removebg-preview.png" id="1_qmb82"]
+
+[node name="Rocklvl3" type="Area2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(-4, 94)
+scale = Vector2(0.573, 0.529)
+texture = ExtResource("1_qmb82")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
+position = Vector2(21, 75)
+rotation = -6.28319
+scale = Vector2(2.21361, 3.64922)
+skew = 0.357792
+polygon = PackedVector2Array(-22.2094, -22.8195, 7.53183, -9.27237, 37.1137, 11.1449, 47.3194, 23.9585, 12.9841, 30.0132, -42.7598, 21.8463, -41.9201, -10.1172)

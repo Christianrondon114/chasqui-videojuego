@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://cnmxs8rt810yq"
+path="res://.godot/imported/cuarto.dialogue-b05836894be59e1900a9f3b8330b9751.tres"
+
+[deps]
+
+source_file="res://dialogues/cuarto.dialogue"
+dest_files=["res://.godot/imported/cuarto.dialogue-b05836894be59e1900a9f3b8330b9751.tres"]
+
+[params]
+
+defaults=true

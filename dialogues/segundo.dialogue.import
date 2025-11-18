@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://dn0cj62ait0cp"
+path="res://.godot/imported/segundo.dialogue-27e5a7ef9e086920cb546c6bec124d61.tres"
+
+[deps]
+
+source_file="res://dialogues/segundo.dialogue"
+dest_files=["res://.godot/imported/segundo.dialogue-27e5a7ef9e086920cb546c6bec124d61.tres"]
+
+[params]
+
+defaults=true
